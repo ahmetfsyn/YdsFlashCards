@@ -1,0 +1,148 @@
+{
+  "version": "1.0",
+  "exportDate": "2025-11-30T19:00:00+03:00",
+  "decks": [
+    {
+      "name": "YDS Essential Vocabulary",
+      "description": "Core vocabulary words for YDS exam preparation",
+      "color": "#6366f1",
+      "cards": [
+        {
+          "english": "ubiquitous",
+          "turkish": "her yerde bulunan",
+          "examples": [
+            "Smartphones have become ubiquitous in modern society.",
+            "The ubiquitous presence of social media affects our daily lives."
+          ],
+          "notes": "Latin: ubique (everywhere)"
+        },
+        {
+          "english": "meticulous",
+          "turkish": "titiz, dikkatli",
+          "examples": [
+            "She was meticulous in her research.",
+            "The detective conducted a meticulous investigation."
+          ],
+          "notes": "Synonym: careful, thorough"
+        },
+        {
+          "english": "ephemeral",
+          "turkish": "geçici, kısa ömürlü",
+          "examples": [
+            "Fame can be ephemeral in the entertainment industry.",
+            "The beauty of cherry blossoms is ephemeral."
+          ],
+          "notes": "Greek: ephemeros (lasting only a day)"
+        },
+        {
+          "english": "pragmatic",
+          "turkish": "pratik, gerçekçi",
+          "examples": [
+            "We need a pragmatic approach to solve this problem.",
+            "His pragmatic attitude helped the team succeed."
+          ],
+          "notes": "Opposite: idealistic"
+        },
+        {
+          "english": "ambiguous",
+          "turkish": "belirsiz, muğlak",
+          "examples": [
+            "The statement was deliberately ambiguous.",
+            "His answer was ambiguous and confusing."
+          ],
+          "notes": "Latin: ambiguus (doubtful)"
+        },
+        {
+          "english": "eloquent",
+          "turkish": "güzel konuşan, etkileyici",
+          "examples": [
+            "She gave an eloquent speech at the conference.",
+            "His eloquent writing style captivated readers."
+          ],
+          "notes": "Related: eloquence (noun)"
+        },
+        {
+          "english": "resilient",
+          "turkish": "dayanıklı, esnek",
+          "examples": [
+            "Children are remarkably resilient.",
+            "The economy proved resilient during the crisis."
+          ],
+          "notes": "Synonym: flexible, adaptable"
+        },
+        {
+          "english": "scrutinize",
+          "turkish": "dikkatle incelemek",
+          "examples": [
+            "The committee will scrutinize the proposal.",
+            "Scientists scrutinize data before drawing conclusions."
+          ],
+          "notes": "Noun form: scrutiny"
+        },
+        {
+          "english": "comprehensive",
+          "turkish": "kapsamlı, geniş",
+          "examples": [
+            "The report provides a comprehensive analysis.",
+            "We need a comprehensive solution to this problem."
+          ],
+          "notes": "Synonym: thorough, complete"
+        },
+        {
+          "english": "inevitable",
+          "turkish": "kaçınılmaz",
+          "examples": [
+            "Change is inevitable in life.",
+            "The outcome was inevitable given the circumstances."
+          ],
+          "notes": "Latin: inevitabilis (unavoidable)"
+        },
+        {
+          "english": "profound",
+          "turkish": "derin, köklü",
+          "examples": [
+            "The book had a profound impact on my thinking.",
+            "She made a profound observation about human nature."
+          ],
+          "notes": "Can mean both deep and intense"
+        },
+        {
+          "english": "advocate",
+          "turkish": "savunmak, desteklemek",
+          "examples": [
+            "She advocates for environmental protection.",
+            "Many doctors advocate regular exercise."
+          ],
+          "notes": "Can be both verb and noun"
+        },
+        {
+          "english": "diligent",
+          "turkish": "çalışkan, gayretli",
+          "examples": [
+            "He is a diligent student who never misses class.",
+            "Diligent practice leads to improvement."
+          ],
+          "notes": "Noun: diligence"
+        },
+        {
+          "english": "substantial",
+          "turkish": "önemli, büyük",
+          "examples": [
+            "There has been substantial progress in the project.",
+            "The company made substantial profits this year."
+          ],
+          "notes": "Synonym: considerable, significant"
+        },
+        {
+          "english": "coherent",
+          "turkish": "tutarlı, anlaşılır",
+          "examples": [
+            "Please provide a coherent explanation.",
+            "His argument was logical and coherent."
+          ],
+          "notes": "Opposite: incoherent"
+        }
+      ]
+    }
+  ]
+}

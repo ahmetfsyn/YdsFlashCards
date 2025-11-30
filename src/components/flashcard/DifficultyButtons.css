@@ -1,0 +1,108 @@
+.difficulty-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-md);
+    width: 100%;
+    max-width: 600px;
+    margin-top: var(--space-xl);
+}
+
+.difficulty-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-xs);
+    padding: var(--space-md);
+    border: 2px solid transparent;
+    border-radius: var(--radius-lg);
+    background-color: var(--color-bg-elevated);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    font-family: var(--font-sans);
+    min-height: 70px;
+}
+
+.difficulty-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+.difficulty-btn:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.difficulty-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.difficulty-label {
+    font-size: var(--font-size-base);
+    font-weight: 600;
+}
+
+.difficulty-shortcut {
+    font-size: var(--font-size-xs);
+    opacity: 0.7;
+    font-weight: 500;
+}
+
+/* Color variants */
+.difficulty-btn-error {
+    border-color: var(--color-error);
+    color: var(--color-error);
+}
+
+.difficulty-btn-error:hover:not(:disabled) {
+    background-color: var(--color-error);
+    color: white;
+}
+
+.difficulty-btn-warning {
+    border-color: var(--color-warning);
+    color: var(--color-warning);
+}
+
+.difficulty-btn-warning:hover:not(:disabled) {
+    background-color: var(--color-warning);
+    color: white;
+}
+
+.difficulty-btn-success {
+    border-color: var(--color-success);
+    color: var(--color-success);
+}
+
+.difficulty-btn-success:hover:not(:disabled) {
+    background-color: var(--color-success);
+    color: white;
+}
+
+.difficulty-btn-info {
+    border-color: var(--color-info);
+    color: var(--color-info);
+}
+
+.difficulty-btn-info:hover:not(:disabled) {
+    background-color: var(--color-info);
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .difficulty-buttons {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .difficulty-btn {
+        min-height: 60px;
+        padding: var(--space-sm);
+    }
+
+    .difficulty-label {
+        font-size: var(--font-size-sm);
+    }
+}

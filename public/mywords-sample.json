@@ -1,0 +1,84 @@
+{
+    "version": "1.0",
+    "exportDate": "2025-11-29T20:13:46.110Z",
+    "lists": [
+        {
+            "id": "1764447219669",
+            "name": "Test Words",
+            "createdAt": 1764447219669,
+            "words": [
+                {
+                    "word": "car",
+                    "meanings": [
+                        {
+                            "category": "Common Usage",
+                            "turkish": "otomobil",
+                            "english": "car"
+                        },
+                        {
+                            "category": "Common Usage",
+                            "turkish": "araba",
+                            "english": "car"
+                        },
+                        {
+                            "category": "General",
+                            "turkish": "vagon",
+                            "english": "car"
+                        }
+                    ],
+                    "phonetic": "/kɑːr/"
+                },
+                {
+                    "word": "house",
+                    "meanings": [
+                        {
+                            "category": "General",
+                            "turkish": "ev",
+                            "english": "house"
+                        },
+                        {
+                            "category": "General",
+                            "turkish": "konut",
+                            "english": "house"
+                        }
+                    ],
+                    "phonetic": "/haʊs/"
+                },
+                {
+                    "word": "book",
+                    "meanings": [
+                        {
+                            "category": "General",
+                            "turkish": "kitap",
+                            "english": "book"
+                        },
+                        {
+                            "category": "Verb",
+                            "turkish": "rezervasyon yapmak",
+                            "english": "book"
+                        }
+                    ],
+                    "phonetic": "/bʊk/"
+                }
+            ]
+        },
+        {
+            "id": "default",
+            "name": "My Words",
+            "createdAt": 1764445730153,
+            "words": [
+                {
+                    "word": "computer",
+                    "meanings": [
+                        {
+                            "category": "General",
+                            "turkish": "bilgisayar",
+                            "english": "computer"
+                        }
+                    ],
+                    "phonetic": "/kəmˈpjuːtər/"
+                }
+            ]
+        }
+    ]
+}
